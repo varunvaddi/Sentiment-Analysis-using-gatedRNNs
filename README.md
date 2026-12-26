@@ -1,4 +1,9 @@
 # Optimizing Sentiment Prediction with LSTM, BiLSTM, and GRU Models
+
+**[Try the live app](https://sentiment-analysis-grnn.streamlit.app/)**: paste a hotel or movie review and see what each model thinks of it, and why.
+
+![Three models calling a hotel review negative, with the words that decided it highlighted](docs/app.png)
+
 Recent advancements in Natural Language Processing have significantly improved sentiment analysis through the use of deep learning models. This study conducts a comparative analysis of three leading RNN architectures: LSTM, BiLSTM, and GRU.
 
 We evaluated the performance of each architecture using two distinct datasets:
@@ -93,4 +98,24 @@ python collect.py runs
 
 `collect.py` expects at least one `stacked` run of each model on both datasets.
 Run the tests with `pip install pytest` and `python -m pytest`.
-The original notebooks are the three `Code_SentimentAnalysis_*.ipynb` files.
+
+## What each file does
+
+| File | Purpose |
+|---|---|
+| `app.py` | Streamlit app |
+| `train.py` | Trains and tests one model |
+| `collect.py` | Copies the best models and all the scores into `models/` for the app |
+| `sentiment/` | Text cleaning, data loading, the networks, word weights and highlighting |
+| `experiments/why_single_layer_failed.py` | Finds out why two of the single-layer models scored 11% |
+
+The original notebooks are kept as they were. The same models are in Python files here:
+
+| Notebook | Same models with |
+|---|---|
+| `Code_SentimentAnalysis_TripAdvisor_hotel_reviews.ipynb` | `python train.py hotel <model> stacked` |
+| `Code_SentimentAnalysis_IMdB_movie_reviews.ipynb` | `python train.py movie <model> stacked` |
+| `Code_SentimentAnalysis_singleRNN_NoAttention_pretrainedEmbeddings.ipynb` | `python train.py hotel <model> single` |
+
+`<model>` is `LSTM`, `BiLSTM` or `GRU`, and each command also needs the `--reviews` and `--glove`
+files shown above. The data charts and the unfinished GRU-on-LSTM model are only in the notebooks.

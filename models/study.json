@@ -1,0 +1,242 @@
+[
+ {
+  "dataset": "hotel",
+  "Model": "LSTM",
+  "Design": "Stacked + attention",
+  "Seed": 0,
+  "Accuracy": 0.8185365853658536,
+  "Macro F1": 0.6967990244418658
+ },
+ {
+  "dataset": "hotel",
+  "Model": "LSTM",
+  "Design": "Stacked + attention",
+  "Seed": 1,
+  "Accuracy": 0.802439024390244,
+  "Macro F1": 0.7005163834936154
+ },
+ {
+  "dataset": "hotel",
+  "Model": "LSTM",
+  "Design": "Stacked + attention",
+  "Seed": 2,
+  "Accuracy": 0.8312195121951219,
+  "Macro F1": 0.6989660026291382
+ },
+ {
+  "dataset": "movie",
+  "Model": "LSTM",
+  "Design": "Stacked + attention",
+  "Seed": 0,
+  "Accuracy": 0.9052228271828998,
+  "Macro F1": 0.9052200175088789
+ },
+ {
+  "dataset": "movie",
+  "Model": "LSTM",
+  "Design": "Stacked + attention",
+  "Seed": 1,
+  "Accuracy": 0.9034079451502319,
+  "Macro F1": 0.9033373654177379
+ },
+ {
+  "dataset": "hotel",
+  "Model": "LSTM",
+  "Design": "Single layer",
+  "Seed": 0,
+  "Accuracy": 0.86,
+  "Macro F1": 0.7240675258220545
+ },
+ {
+  "dataset": "hotel",
+  "Model": "LSTM",
+  "Design": "Single layer",
+  "Seed": 1,
+  "Accuracy": 0.8346341463414634,
+  "Macro F1": 0.7087696020156606
+ },
+ {
+  "dataset": "hotel",
+  "Model": "LSTM",
+  "Design": "Single layer",
+  "Seed": 2,
+  "Accuracy": 0.8492682926829268,
+  "Macro F1": 0.7075735703391289
+ },
+ {
+  "dataset": "movie",
+  "Model": "LSTM",
+  "Design": "Single layer",
+  "Seed": 0,
+  "Accuracy": 0.8915103851582981,
+  "Macro F1": 0.8914855640123817
+ },
+ {
+  "dataset": "movie",
+  "Model": "LSTM",
+  "Design": "Single layer",
+  "Seed": 1,
+  "Accuracy": 0.8886872353297036,
+  "Macro F1": 0.8886669124314805
+ },
+ {
+  "dataset": "hotel",
+  "Model": "BiLSTM",
+  "Design": "Stacked + attention",
+  "Seed": 0,
+  "Accuracy": 0.8521951219512195,
+  "Macro F1": 0.7183168250619948
+ },
+ {
+  "dataset": "hotel",
+  "Model": "BiLSTM",
+  "Design": "Stacked + attention",
+  "Seed": 1,
+  "Accuracy": 0.8253658536585365,
+  "Macro F1": 0.6808214866167069
+ },
+ {
+  "dataset": "hotel",
+  "Model": "BiLSTM",
+  "Design": "Stacked + attention",
+  "Seed": 2,
+  "Accuracy": 0.8419512195121951,
+  "Macro F1": 0.7150711750660895
+ },
+ {
+  "dataset": "movie",
+  "Model": "BiLSTM",
+  "Design": "Stacked + attention",
+  "Seed": 0,
+  "Accuracy": 0.906634402097197,
+  "Macro F1": 0.9066289194366041
+ },
+ {
+  "dataset": "movie",
+  "Model": "BiLSTM",
+  "Design": "Stacked + attention",
+  "Seed": 1,
+  "Accuracy": 0.9072393627747529,
+  "Macro F1": 0.9072234231959582
+ },
+ {
+  "dataset": "hotel",
+  "Model": "BiLSTM",
+  "Design": "Single layer",
+  "Seed": 0,
+  "Accuracy": 0.8370731707317073,
+  "Macro F1": 0.7057144658694955
+ },
+ {
+  "dataset": "hotel",
+  "Model": "BiLSTM",
+  "Design": "Single layer",
+  "Seed": 1,
+  "Accuracy": 0.7985365853658537,
+  "Macro F1": 0.7013000356867902
+ },
+ {
+  "dataset": "hotel",
+  "Model": "BiLSTM",
+  "Design": "Single layer",
+  "Seed": 2,
+  "Accuracy": 0.8439024390243902,
+  "Macro F1": 0.7129622733134586
+ },
+ {
+  "dataset": "movie",
+  "Model": "BiLSTM",
+  "Design": "Single layer",
+  "Seed": 0,
+  "Accuracy": 0.8913087315991127,
+  "Macro F1": 0.8912744935849779
+ },
+ {
+  "dataset": "movie",
+  "Model": "BiLSTM",
+  "Design": "Single layer",
+  "Seed": 1,
+  "Accuracy": 0.8921153458358541,
+  "Macro F1": 0.8920765680294531
+ },
+ {
+  "dataset": "hotel",
+  "Model": "GRU",
+  "Design": "Stacked + attention",
+  "Seed": 0,
+  "Accuracy": 0.8536585365853658,
+  "Macro F1": 0.7012430670997624
+ },
+ {
+  "dataset": "hotel",
+  "Model": "GRU",
+  "Design": "Stacked + attention",
+  "Seed": 1,
+  "Accuracy": 0.8126829268292682,
+  "Macro F1": 0.7021716099844301
+ },
+ {
+  "dataset": "hotel",
+  "Model": "GRU",
+  "Design": "Stacked + attention",
+  "Seed": 2,
+  "Accuracy": 0.8346341463414634,
+  "Macro F1": 0.701605634348636
+ },
+ {
+  "dataset": "movie",
+  "Model": "GRU",
+  "Design": "Stacked + attention",
+  "Seed": 0,
+  "Accuracy": 0.9034079451502319,
+  "Macro F1": 0.9034078037479802
+ },
+ {
+  "dataset": "movie",
+  "Model": "GRU",
+  "Design": "Stacked + attention",
+  "Seed": 1,
+  "Accuracy": 0.9062310949788264,
+  "Macro F1": 0.906223025905501
+ },
+ {
+  "dataset": "hotel",
+  "Model": "GRU",
+  "Design": "Single layer",
+  "Seed": 0,
+  "Accuracy": 0.8492682926829268,
+  "Macro F1": 0.7278468455411423
+ },
+ {
+  "dataset": "hotel",
+  "Model": "GRU",
+  "Design": "Single layer",
+  "Seed": 1,
+  "Accuracy": 0.817560975609756,
+  "Macro F1": 0.6864270760504044
+ },
+ {
+  "dataset": "hotel",
+  "Model": "GRU",
+  "Design": "Single layer",
+  "Seed": 2,
+  "Accuracy": 0.8580487804878049,
+  "Macro F1": 0.7154282307059473
+ },
+ {
+  "dataset": "movie",
+  "Model": "GRU",
+  "Design": "Single layer",
+  "Seed": 0,
+  "Accuracy": 0.8917120387174834,
+  "Macro F1": 0.8916972235228625
+ },
+ {
+  "dataset": "movie",
+  "Model": "GRU",
+  "Design": "Single layer",
+  "Seed": 1,
+  "Accuracy": 0.8874773139745916,
+  "Macro F1": 0.8874734657295156
+ }
+]
